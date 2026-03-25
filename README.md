@@ -34,33 +34,7 @@ The start screen where you configure timer duration and set a focus goal.
 
 启动页面，设定计时时长和专注目标。
 
-```
-┌──────────────────────────────────┐
-│  MyClock                EN  - x │  <- Title bar with language toggle
-├──────────────────────────────────┤
-│                                  │
-│       Set Focus Time             │
-│                                  │
-│   ┌──────┐ ┌──────┐ ┌──────┐   │
-│   │ 15m  │ │ 25m  │ │ 30m  │   │  <- Preset time buttons
-│   └──────┘ └──────┘ └──────┘   │
-│   ┌──────┐ ┌──────┐ ┌──────┐   │
-│   │ 45m  │ │ 60m  │ │ 90m  │   │
-│   └──────┘ └──────┘ └──────┘   │
-│                                  │
-│   Custom: [____] minutes         │  <- Custom time input
-│                                  │
-│   Goal: [What's your goal?___]   │  <- Focus goal input
-│                                  │
-│      ┌──────────────────┐       │
-│      │   Start Focus     │       │  <- Start button
-│      └──────────────────┘       │
-│                                  │
-│   Today 3 · This Week 12 · Total │  <- Stats summary
-│                                  │
-│              [ History ]         │  <- History button
-└──────────────────────────────────┘
-```
+![Settings View](screenshots/settings.png)
 
 ### 2. Compact Mode / 紧凑沙漏模式
 
@@ -68,25 +42,7 @@ A small always-on-top window showing only the animated hourglass. Drag to move, 
 
 小型置顶窗口，仅显示动态沙漏。拖动移动，点击展开。
 
-```
-        ┌────────────┐
-        │  ___..___  │
-        │ /::::::::\ │  <- Sand filling upper chamber
-        │ \::::::::/  │
-        │  \::::::/   │
-        │   \::::/    │
-        │    \::/     │     Sand falls grain by grain,
-        │     ||      │     synchronized with timer
-        │    /  \     │
-        │   /    \    │
-        │  /      \   │
-        │ /........\ │  <- Sand accumulating in bottom
-        │ \________/  │
-        │             │
-        │ Write code  │  <- Goal text (if set)
-        └────────────┘
-         160 x 220 px
-```
+![Compact Mode](screenshots/compact.png)
 
 **Interactions / 交互:**
 - **Click** → Expand to panel view / 点击 → 展开面板
@@ -98,25 +54,7 @@ Full control panel with timer display, controls, and a mini hourglass button.
 
 完整控制面板，显示倒计时、控制按钮和迷你沙漏。
 
-```
-┌──────────────────────────────────┐
-│  24:35 - Focus Mode     EN  - x │  <- Time in title bar
-├──────────────────────────────────┤
-│                                  │
-│            24:35                 │  <- Large countdown display
-│           FOCUSING               │  <- Mode label
-│         Write code               │  <- Goal text
-│                                  │
-│      ⏸    ⌛    ⟲              │  <- Pause, Hourglass, Reset
-│            ^^                    │
-│      Mini hourglass button       │  <- Click to return to compact
-│       (animated 32x40)           │
-│                                  │
-│         🍅🍅🍅                  │  <- Completed pomodoros
-│                                  │
-│              [ History ]         │
-└──────────────────────────────────┘
-```
+![Panel View](screenshots/panel.png)
 
 **Controls / 控制:**
 - **⏸ / ▶** — Pause / Resume timer / 暂停 / 恢复计时
@@ -158,33 +96,7 @@ Weekly view of all Pomodoro sessions, grouped by day.
 
 按周展示的番茄记录，按日分组。
 
-```
-┌──────────────────────────────────┐
-│  MyClock                EN  - x │
-├──────────────────────────────────┤
-│                                  │
-│  ◀  2026-03-23 ~ 2026-03-29  ▶ │  <- Week navigator
-│                                  │
-│  Mon 3/23                        │
-│  │ 🍅 09:30  25min ✓ Write code │  <- Work session record
-│  │ 🌿 09:55   5min ✓            │  <- Break session record
-│  │ 🍅 10:00  25min ✓ Fix bugs   │
-│                                  │
-│  Tue 3/24                        │
-│  │ 🍅 14:00  45min ✓ Design API │
-│  │ 🍅 15:00  25min ✗            │  <- Incomplete session
-│                                  │
-│  Wed 3/25  (today)               │  <- Today highlighted
-│  │ 🍅 08:30  25min ✓ Review PR  │
-│  │ -                             │
-│                                  │
-│  Thu 3/26                        │
-│  │ -                             │  <- No records
-│  ...                             │
-│                                  │
-│              [ Back ]            │
-└──────────────────────────────────┘
-```
+![History View](screenshots/history.png)
 
 ### 6. Mini Hourglass Window / 迷你沙漏窗口
 
